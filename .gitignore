@@ -6,3 +6,8 @@ _cta-backup/
 *.bak
 .DS_Store
 Thumbs.db
+SKILL*.md
+NOVATENT-COMPREHENSIVE-SEO-AUDIT.md
+.agents/
+_cta-backup/
+_draft-template/

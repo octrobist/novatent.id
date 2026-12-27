@@ -1,4 +1,3 @@
-jQuery(window).on('load', function () {
-           jQuery("body").addClass("page-loaded");
-            ("loaded")
-        });
+document.addEventListener('DOMContentLoaded', function () {
+  document.body.classList.add('page-loaded');
+});

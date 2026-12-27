@@ -1,11 +1,11 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kontak Kami | NOVATENT - Jasa Tenda Membrane Indonesia</title>
-  <meta name="description" content="Hubungi NOVATENT untuk konsultasi, survei lokasi, desain 3D, dan penawaran harga pemasangan baru tenda membrane di Jabodetabek, Kalimantan, dan seluruh Indonesia. WhatsApp: 0822 2926 5454.">
+  <meta name="description" content="Hubungi NOVATENT untuk konsultasi, survei lokasi, desain 3D, dan penawaran tenda membrane di Jabodetabek, Kalimantan &amp; Indonesia. WA: 0822 2926 5454.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://novatent.id/kontak.html">
   <link rel="icon" href="assets/img/logo/heading-img-2x.png" type="image/png">
@@ -17,13 +17,13 @@
   <meta property="og:description" content="Konsultasi ukuran lahan, desain 3D, dan penawaran harga tenda membrane terbaik bersama tim NOVATENT.">
   <meta property="og:url" content="https://novatent.id/kontak.html">
   <meta property="og:site_name" content="NOVATENT">
-  <meta property="og:image" content="https://novatent.id/assets/img/logo/logo.png">
+  <meta property="og:image" content="https://novatent.id/assets/img/logo/og-image-1200x630.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kontak Kami | NOVATENT">
   <meta name="twitter:description" content="Hubungi tim NOVATENT di 0822 2926 5454 atau info@novatent.id untuk kebutuhan tenda membrane Anda.">
-  <meta name="twitter:image" content="https://novatent.id/assets/img/logo/logo.png">
+  <meta name="twitter:image" content="https://novatent.id/assets/img/logo/og-image-1200x630.png">
 
   <!-- CSS -->
   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
@@ -64,15 +64,18 @@
       },
       {
         "@type": "LocalBusiness",
+        "@id": "https://novatent.id/#organization",
         "name": "NOVATENT",
         "url": "https://novatent.id/",
         "logo": "https://novatent.id/assets/img/logo/logo.png",
+        "image": "https://novatent.id/assets/img/logo/logo.png",
         "telephone": "+6282229265454",
         "email": "info@novatent.id",
+        "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Jl. Cisarua KM 03 Cimahigirang, Cikahuripan, Kec. Kadudampit",
-          "addressLocality": "Kab. Sukabumi",
+          "addressLocality": "Kabupaten Sukabumi",
           "addressRegion": "Jawa Barat",
           "addressCountry": "ID"
         },
@@ -84,7 +87,21 @@
         "areaServed": {
           "@type": "Country",
           "name": "Indonesia"
-        }
+        },
+        "department": [
+          {
+            "@type": "LocalBusiness",
+            "name": "NOVATENT Marketing Gallery",
+            "telephone": "+6282229265454",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jl Raya Ciapus, Sukamantri, Kec. Tamansari",
+              "addressLocality": "Kabupaten Bogor",
+              "addressRegion": "Jawa Barat",
+              "addressCountry": "ID"
+            }
+          }
+        ]
       }
     ]
   }
@@ -149,6 +166,9 @@
                   <li><a href="layanan.html">Layanan Kami</a></li>
                   <li><a href="layanan-spesifikasi.html">Detail Layanan</a></li>
                   <li><a href="tenda-membrane-jakarta.html">Tenda Membrane Jakarta</a></li>
+                  <li><a href="tenda-membrane-bogor.html">Tenda Membrane Bogor</a></li>
+                  <li><a href="tenda-membrane-sukabumi.html">Tenda Membrane Sukabumi</a></li>
+                  <li><a href="tenda-membrane-bandung.html">Tenda Membrane Bandung</a></li>
                   <li><a href="tenda-membrane-kalimantan.html">Tenda Membrane Kalimantan</a></li>
                 </ul>
               </li>
@@ -194,6 +214,9 @@
             <li><a href="layanan.html">Layanan Kami</a></li>
             <li><a href="layanan-spesifikasi.html">Detail Layanan</a></li>
             <li><a href="tenda-membrane-jakarta.html">Tenda Membrane Jakarta</a></li>
+            <li><a href="tenda-membrane-bogor.html">Tenda Membrane Bogor</a></li>
+            <li><a href="tenda-membrane-sukabumi.html">Tenda Membrane Sukabumi</a></li>
+            <li><a href="tenda-membrane-bandung.html">Tenda Membrane Bandung</a></li>
             <li><a href="tenda-membrane-kalimantan.html">Tenda Membrane Kalimantan</a></li>
           </ul>
         </li>
@@ -273,17 +296,25 @@
           <div class="col-lg-8">
             <div class="content-info">
               <h5>Diskusi desain atap arsitektural dengan tim kami</h5>
-              <form class="content-form" id="contact-form" method="post" action="#">
+              <form class="content-form" id="contact-form" method="post" action="contact.php">
                 <div class="row">
-                  <div class="col-lg-6">
-                    <input type="text" name="complete_name" placeholder="Nama Lengkap" required>
+                  <div style="position:absolute;left:-9999px;" aria-hidden="true">
+                    <label for="website-hp">Jangan diisi</label>
+                    <input type="text" id="website-hp" name="website" tabindex="-1" autocomplete="off">
                   </div>
                   <div class="col-lg-6">
-                    <input type="email" name="email_address" placeholder="Email" required>
+                    <label for="contact-name" class="visually-hidden">Nama Lengkap</label>
+                    <input id="contact-name" type="text" name="complete_name" placeholder="Nama Lengkap" required>
+                  </div>
+                  <div class="col-lg-6">
+                    <label for="contact-email" class="visually-hidden">Email</label>
+                    <input id="contact-email" type="email" name="email_address" placeholder="Email" required>
                   </div>
                   <div class="col-lg-12">
-                    <input type="tel" name="phone_no" placeholder="No. Telp / WhatsApp" required>
-                    <textarea name="message" placeholder="Ceritakan ukuran lahan, lokasi proyek, dan kebutuhan tenda membrane Anda"></textarea>
+                    <label for="contact-phone" class="visually-hidden">No. Telp / WhatsApp</label>
+                    <input id="contact-phone" type="tel" name="phone_no" placeholder="No. Telp / WhatsApp" required>
+                    <label for="contact-message" class="visually-hidden">Pesan</label>
+                    <textarea id="contact-message" name="message" placeholder="Ceritakan ukuran lahan, lokasi proyek, dan kebutuhan tenda membrane Anda"></textarea>
                     <button type="submit" class="theme-btn hvr-light">Kirim Pesan</button>
                   </div>
                 </div>
@@ -361,13 +392,13 @@
             <div class="hero-three-slider swiper">
               <div class="swiper-wrapper">
                 <div class="swiper-slide">
-                  <img src="https://placehold.co/306x140" alt="Galeri proyek tenda membrane NOVATENT 1" width="306" height="140" loading="lazy" decoding="async">
+                  <img src="/assets/img/novatent_kanopi-membrane-kafe-dan-restoran-outdoor.webp" alt="Galeri proyek tenda membrane NOVATENT 1" width="306" height="140" loading="lazy" decoding="async">
                 </div>
                 <div class="swiper-slide">
-                  <img src="https://placehold.co/306x140" alt="Galeri proyek tenda membrane NOVATENT 2" width="306" height="140" loading="lazy" decoding="async">
+                  <img src="/assets/img/novatent_carport-tenda-membrane-rumah-modern.webp" alt="Galeri proyek tenda membrane NOVATENT 2" width="306" height="140" loading="lazy" decoding="async">
                 </div>
                 <div class="swiper-slide">
-                  <img src="https://placehold.co/306x140" alt="Galeri proyek tenda membrane NOVATENT 3" width="306" height="140" loading="lazy" decoding="async">
+                  <img src="/assets/img/novatent_atap-membrane-lapangan-olahraga-padel.webp" alt="Galeri proyek tenda membrane NOVATENT 3" width="306" height="140" loading="lazy" decoding="async">
                 </div>
               </div>
               <div class="swiper-pagination"></div>

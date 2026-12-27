@@ -2,5 +2,8 @@
 Allow: /
 Disallow: /_draft-template/
 Disallow: /_cta-backup/
+Disallow: /assets/license/
+Disallow: /assets/font/flaticon_mycollection.html
+Disallow: /SKILL
 
 Sitemap: https://novatent.id/sitemap.xml
