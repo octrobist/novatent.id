@@ -1,0 +1,6 @@
+﻿User-agent: *
+Allow: /
+Disallow: /_draft-template/
+Disallow: /_cta-backup/
+
+Sitemap: https://novatent.id/sitemap.xml
