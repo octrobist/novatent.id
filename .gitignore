@@ -1,0 +1,8 @@
+﻿_draft-template/
+_cta-backup/
+*.7z
+*.zip
+*.tar.gz
+*.bak
+.DS_Store
+Thumbs.db

@@ -1,0 +1,126 @@
+.project-mind-section {
+    background-color: $theme-colour;
+    position: relative;
+    padding-top: 140px;
+    padding-bottom: 140px;
+    overflow: hidden;
+
+    @include respond-to("xxl") {
+        padding-top: 120px;
+        padding-bottom: 120px;
+    }
+
+    @include respond-to("md") {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    @include respond-to("sm") {
+        padding-top: 60px;
+    }
+
+    img {
+        position: absolute;
+        right: -40px;
+        bottom: -60px;
+
+        @include respond-to("xxl") {
+            width: 77%;
+            bottom: 0;
+        }
+
+        @include respond-to("lg") {
+            right: -40px;
+            bottom: -7px;
+        }
+
+        @include respond-to("md") {
+            width: 100%;
+        }
+    }
+
+    img.cloud {
+        width: 30%;
+        top: 11%;
+        right: 25%;
+        opacity: 0;
+        transition: .7s all;
+        transform: scale(.8);
+
+        @include respond-to("lg") {
+            display: none;
+        }
+
+        &:hover {
+            img.cloud {
+                opacity: 1;
+                transform: scale(1.0);
+            }
+        }
+    }
+
+    &:hover {
+        img.cloud {
+            opacity: 1;
+            transform: scale(1.0);
+        }
+    }
+
+    .theme-btn.hvr-light {
+        background-color: $white-colour;
+        padding: 12px 34px;
+
+        &:after {
+            background-color: $theme-colour;
+        }
+
+        &:before {
+            background-color: $drak-color;
+        }
+
+        &:hover {
+            color: $white-colour;
+        }
+    }
+
+    h2 {
+        font-size: 90px;
+        font-weight: bold;
+        position: relative;
+        z-index: 11;
+        width: 71%;
+        padding-bottom: 20px;
+        padding-top: 12px;
+
+        @include respond-to("xxl") {
+
+            font-size: 72px;
+        }
+
+        @include respond-to("lg") {
+            font-size: 50px;
+            width: 100%;
+        }
+
+        @include respond-to("md") {
+            font-size: 38px;
+        }
+
+        @include respond-to("sm") {
+            font-size: 30px;
+        }
+    }
+
+    span {
+        font-size: 22px;
+        font-weight: 700;
+
+        @include respond-to("xxl") {
+            font-size: 18px;
+        }
+
+        @include respond-to("sm") {
+            font-size: 14px;
+        }
+    }
+}
